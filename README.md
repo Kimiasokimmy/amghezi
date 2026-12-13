@@ -1,2 +1,3 @@
 # amghezi
-just a test project for a tutorial
+esmesho bezar amghezi
+dore kolash ghermezi
